@@ -17,7 +17,7 @@ Total 100.0 g.
 
 1. Alcohol into the bottle; add ambroxan, swirl till dissolved (rest 10 minutes if cloudy).
 2. Weigh in the rest, re-zeroing each time: sandalwood, cedar, iris, leather, cardamom, violet, papyrus. Cap, shake 1 minute.
-3. Macerate/cure 4 weeks, cool and dark: shake daily in week 1, then leave alone. Paper-test; expect creamy, powdery, dry-woody.
+3. Macerate/cure 4 weeks, cool and dark: shake daily in week 1, then leave alone. Label/date it. Paper-test; expect creamy, powdery, dry-woody.
 
 Safety: patch-test first - dab a little on a small inner-elbow patch, wait 24 hours; do not wear if red, itchy or burning. Avoid broken skin/eyes. Flammable: keep from flames/children."""
 
